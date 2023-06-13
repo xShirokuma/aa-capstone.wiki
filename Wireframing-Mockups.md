@@ -2,7 +2,7 @@ Landing
 
 <img width="1722" alt="landing" src="https://github.com/xShirokuma/aA-capstone/assets/23349204/0d57bcec-5764-4b0d-8497-775ffcbc7167">
 ![login](https://github.com/xShirokuma/aA-capstone/assets/23349204/2f9ed0b8-f0f0-48ef-a9f7-a8c29f6bdcdf)
-![signup](https://github.com/xShirokuma/aA-capstone/assets/23349204/b9c1431c-1beb-4ed7-bf0e-c34adf1df235)
+![signup](https://github.com/xShirokuma/aA-capstone/assets/23349204/c8376d4b-c5ec-4936-8ae7-436d6940c4d6)
 
 Feed
 ![feed](https://github.com/xShirokuma/aA-capstone/assets/23349204/f1c14367-b7f9-4142-aa17-357952ee8c80)
