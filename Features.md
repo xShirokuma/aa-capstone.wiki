@@ -28,8 +28,8 @@
 - Logged in users can read comments from other users.
 - Logged in users can edit or delete their own comments on pins.
 
-## BONUS 1
+## 5) BONUS 1
 - AWS Implementation - Creating a pin prompts the user to upload a file.
 
-## BONUS 2
+## 6) BONUS 2
 - Pins are tagged into searchable categories.
