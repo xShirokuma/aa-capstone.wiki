@@ -7,7 +7,6 @@
 # Feed
 ![feed](https://github.com/xShirokuma/aA-capstone/assets/23349204/f1c14367-b7f9-4142-aa17-357952ee8c80)
 ![save](https://github.com/xShirokuma/aA-capstone/assets/23349204/d20248fb-c937-494c-9ef4-1049ff2436ec)
-<img width="1722" alt="landing" src="https://github.com/xShirokuma/aA-capstone/assets/23349204/4ed00b2c-8c85-4e57-a84d-9418f56bb5f8">
 
 # Profile
 ![delete_1](https://github.com/xShirokuma/aA-capstone/assets/23349204/a43cbab8-057a-4d06-8df0-01d286eb4272)
